@@ -14,6 +14,7 @@ Most of those services should also allow you authenticate and control users.
 In order for devices from the internet to connect directly to your global IP address, you need to edit your router's firewall settings.
 For default, GodotTogether uses the `5017` port.
 
-There are plenty of different routers out there, so making a manual here might not be the best idea.
+It's not recommended as it exposes your device to potential attacks from the internet.
 
+There are plenty of different routers out there, so making a manual here might not be the best idea.
 Please refer to your router's manual or online guides.
