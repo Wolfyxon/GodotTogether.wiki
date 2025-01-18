@@ -7,3 +7,9 @@ If you're hosting, users who join will automatically have your entire project do
 They can also ruin your entire project.
 
 When joining, be aware that other users can also be malicious, not only the host. 
+
+# Don't use public networks
+You shouldn't use public Wi-Fi networks such as cafes or restaurants, as anyone from them would see your server.
+You should only use private networks that only people you want to collaborate with connect to.
+
+If you can't use the same physical network, refer to [hosting outside your network](Hosting-outside-your-network).
