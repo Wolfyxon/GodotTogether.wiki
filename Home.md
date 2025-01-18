@@ -1,3 +1,3 @@
-Wiki under constructions!
+Wiki under construction!
 
 If you have any questions, use [issues](https://github.com/Wolfyxon/GodotTogether/issues) for now.
