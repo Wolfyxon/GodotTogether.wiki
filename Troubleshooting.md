@@ -11,3 +11,6 @@ If you see
   ERROR: Failed loading resource: res://addons/GodotTogether/src/scenes/GUI/chat/chat.tscn. Make sure resources have been imported by opening the project in the editor at least once.
 ```
 don't worry, it's just Godot being weird. The plugin should still work.
+
+# I have a problem with something else
+[Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) and I'll get in touch with you.
