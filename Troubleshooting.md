@@ -1,7 +1,7 @@
-Common issues and how to resolve them
+# Common issues and how to resolve them
 
-# A bunch of errors when opening Godot with the plugin
-If you see
+## A bunch of errors when opening Godot with the plugin
+You may see:
 ```
   ERROR: scene/resources/resource_format_text.cpp:282 - Parse Error: Busy. [Resource file res://addons/GodotTogether/src/scenes/GUI/chat/chat.tscn:33]
   ERROR: Failed loading resource: res://addons/GodotTogether/src/scenes/GUI/chat/chat.tscn. Make sure resources have been imported by opening the project in the editor at least once.
@@ -10,7 +10,7 @@ If you see
   ERROR: scene/resources/resource_format_text.cpp:282 - Parse Error: Busy. [Resource file res://addons/GodotTogether/src/scenes/GUI/chat/chat.tscn:33]
   ERROR: Failed loading resource: res://addons/GodotTogether/src/scenes/GUI/chat/chat.tscn. Make sure resources have been imported by opening the project in the editor at least once.
 ```
-don't worry, it's just Godot being weird. The plugin should still work.
+Don't worry, it's just Godot being weird. The plugin should still work.
 
-# I have a problem with something else
-[Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) and I'll get in touch with you.
+## I have a problem with something else
+[Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) to submit a question or a bug report.
