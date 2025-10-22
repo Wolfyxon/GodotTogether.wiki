@@ -1,5 +1,4 @@
-# FAQ
-Frequently asked questions
+Frequently asked questions.
 
 ## How do I install it?
 See [installation guide in README](https://github.com/Wolfyxon/GodotTogether?tab=readme-ov-file#installation).
