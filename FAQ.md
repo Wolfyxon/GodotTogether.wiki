@@ -1,0 +1,15 @@
+# FAQ
+Frequently asked questions
+
+## How do I install it?
+See [installation guide in README](https://github.com/Wolfyxon/GodotTogether?tab=readme-ov-file#installation).
+
+## How do I use it with someone outside of my network?
+See the [hosting outside your network](Hosting-outside-your-network) guide.
+
+## Does it support Godot 3?
+No.   
+The plugin is only supported and developed on the latest version of Godot 4.
+
+## I found a bug / I have a question
+Feel free to [open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) if you found a bug or have a question.
