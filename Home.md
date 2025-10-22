@@ -1,6 +1,7 @@
 Wiki under construction!
 
 **Must read:**
+- [FAQ: Frequently asked questions](FAQ)
 - [Safety tips](Safety-tips)
 - [Hosting outside your network](Hosting-outside-your-network)
 
