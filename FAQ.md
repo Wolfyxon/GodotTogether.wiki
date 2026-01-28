@@ -10,5 +10,10 @@ See the [hosting outside your network](Hosting-outside-your-network) guide.
 No.   
 The plugin is only supported and developed on the latest version of Godot 4.
 
+## Does the GPL3 license mean my game must be open source?
+**No**.
+
+The license only applies to the plugin itself. Your projects are your property and you have full rights over them.
+
 ## I found a bug / I have a question
 Feel free to [open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) if you found a bug or have a question.
