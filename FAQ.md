@@ -7,7 +7,8 @@ See [installation guide in README](https://github.com/Wolfyxon/GodotTogether?tab
 See the [hosting outside your network](Hosting-outside-your-network) guide.
 
 ## Does it support Godot 3?
-No.   
+No.
+
 The plugin is only supported and developed on the latest version of Godot 4.
 
 ## Does the GPL3 license mean my game must be open source?
