@@ -1,4 +1,5 @@
 # Common issues and how to resolve them
+Also see [[FAQ]].
 
 ## A bunch of errors when opening Godot with the plugin
 You may see:
