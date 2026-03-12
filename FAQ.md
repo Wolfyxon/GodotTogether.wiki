@@ -15,9 +15,9 @@ The plugin is only supported and developed on the latest version of Godot 4.
 **No**.
 
 The license applies **only to the plugin itself**.  
-Your projects are your property and you have full rights over them.
+Your projects are **your property** and you have **full rights** over them.
 
-Just make sure to add `addons/GodotTogether` to your exclude list for each export so the plugin's code doesn't end up in your game, where it's useless anyway, but I won't be mad if you don't.
+Just make sure to add `addons/GodotTogether` to your exclude list for each export so the plugin's code doesn't end up in your export game, where it's useless anyway, but I won't be mad if you don't.
 
 ## I found a bug / I have a question
 Feel free to [open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) if you found a bug or have a question.
