@@ -13,5 +13,11 @@ You may see:
 ```
 Don't worry, it's just Godot being weird. The plugin should still work.
 
+## My node changes don't appear for other users 
+This is a bug that keeps getting fixed and reappearing.
+This is not your fault.
+
+You can try restarting the plugin or rejoining.
+
 ## I have a problem with something else
 [Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) to submit a question or a bug report.
