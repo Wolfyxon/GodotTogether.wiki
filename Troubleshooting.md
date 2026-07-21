@@ -22,6 +22,7 @@ YourProject
 |_ addons
   |_ GodotTogether
     |_ plugin.cfg
+
 |_ project.godot
 ```
  
