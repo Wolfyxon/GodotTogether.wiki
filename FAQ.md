@@ -13,10 +13,11 @@ No.
 
 The plugin is only supported and developed on the latest version of Godot 4.
 
-## Does the GPL3 license mean my game must be open source?
-**No**.
+## Can I use the plugin in a commercial project?
+**Yes!**
+You can **freely create** paid closed source **commercial projects**.
 
-The license applies **only to the plugin itself**.  
+The GPL license applies **only to the plugin itself**.  
 Your projects are **your property** and you have **full rights** over them.
 
 Just make sure to add `addons/GodotTogether` to your exclude list for each export so the plugin's code doesn't end up in your export game, where it's useless anyway, but I won't be mad if you don't.
