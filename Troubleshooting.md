@@ -4,7 +4,7 @@ Also see the [frequently asked questions](FAQ).
 ## The plugin doesn't appear in the plugins tab
 Ensure the unpacked plugin folder is placed in the `addons` folder.
 
-The file structure must look like this:
+The file structure **must** look like this:
 ```
 YourProject
 |_ addons
@@ -13,6 +13,7 @@ YourProject
 
 |_ project.godot
 ```
+Exact names are important!
  
 ## Godot freezes/crashes when reloading a scene
 This is a very annoying bug that the solution for is still unknown.
