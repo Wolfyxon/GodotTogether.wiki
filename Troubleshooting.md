@@ -20,6 +20,11 @@ This is a very annoying bug that the solution for is still unknown.
 
 There isn't much you can do.
 
+## Godot crashes when starting the plugin
+This is a known issue on Windows. Its cause is unknown.
+
+Simply try again.
+
 ## My node changes don't appear for other users 
 This is a bug that keeps getting fixed and reappearing.
 This is not your fault.
