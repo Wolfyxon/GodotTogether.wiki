@@ -18,7 +18,10 @@ Exact names are important!
 ## Godot freezes/crashes when reloading a scene
 This is a very annoying bug that the solution for is still unknown.
 
-There isn't much you can do.
+It seems to most commonly happen when you reload a scene, while having nodes selected.  
+This is the Godot bug report: https://github.com/godotengine/godot/issues/114710
+
+Remember to unselect all nodes before reloading scenes, and hope for the best. 
 
 ## Godot crashes when starting the plugin
 This is a known issue on Windows. Its cause is unknown.
