@@ -2,10 +2,11 @@ Wiki under construction!
 
 **Must read:**
 - [FAQ: Frequently asked questions](FAQ)
-- [Safety tips](Safety-tips)
+- [[Troubleshooting]]
 - [Hosting outside your network](Hosting-outside-your-network)
+- [Safety tips](Safety-tips)
 
 **Useful links:**
 - [Contributing guide](https://github.com/Wolfyxon/GodotTogether/blob/main/CONTRIBUTING.md)
 
-If you have any questions, use [issues](https://github.com/Wolfyxon/GodotTogether/issues).
+If you have any questions, found a bug, or have a suggestion, don't hesitate to [open an issue](https://github.com/Wolfyxon/GodotTogether/issues).
