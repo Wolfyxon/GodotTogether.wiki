@@ -11,7 +11,7 @@ All **connected devices**, are then able to **communicate with each other** base
 
 For example on ZeroTier, that IP address is called ZT or managed IP which you will see for every device in the network's admin panel.
 
-Here's a list of example services with free plans:
+Here's a list of example services with **free** plans:
 | Service                               | Max free connections | Connection method    | Account required* |
 |---------------------------------------|----------------------|----------------------|-------------------|
 | [ZeroTier](https://www.zerotier.com/) | 10                   | Network ID           |❌                 |
