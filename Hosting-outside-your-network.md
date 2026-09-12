@@ -6,16 +6,17 @@ THIS PAGE IS LINKED IN THE PLUGIN!
 If you can't be in the same Wi-Fi network as the people you want to collaborate with, you can use network tunneling services or make your device visible to the whole internet.
 
 # Tunneling / VPN (recommended)
-Tunneling allows you to create a virtual LAN network over the internet that you and others can connect to.
-Devices in the network will be able to interact with each other just like if they are connected to the same router.
+Tunneling allows you to **create a virtual LAN over the internet** that you and others can connect to.  
+All **connected devices**, are then able to **communicate with each other** based on their **assigned local IP addresses**.
 
-Most of those services should also allow you to whitelist and block users to ensure your network is secure.
+For example on ZeroTier, that IP address is called the **managed IP** which you will see for every device in the network's admin panel.
 
+Here's a list of example services:
 - [ZeroTier](https://www.zerotier.com/)
 - [Tailscale](https://tailscale.com/)
 - [OpenVPN](https://openvpn.net/)
 
-# Opening ports
+# Port forwarding
 >[!WARNING]
 > It's not recommended as it exposes your device to potential attacks from the internet.
 >
