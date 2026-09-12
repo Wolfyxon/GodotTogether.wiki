@@ -1,6 +1,21 @@
 # Common issues and how to resolve them
 Also see the [frequently asked questions](FAQ).
 
+## I can't connect
+
+Here's a checklist:
+- Do you have internet or local connection? (Trust me, even the smartest people can forget this)
+- Is the host properly exposed? [How to host outside your local network](Hosting-outside-your-network)
+- Are both of you authorized in the network?
+- See if both of you can reach each other by running in your terminals/cmd: `ping ip.address.here`
+- Are you connecting to the same port as the server is running on?
+
+## I'm stuck on "Waiting for host's approval"
+This means the host hasn't manually approved your connection.
+Tell them to do that.
+
+Otherwise this is a bug. Please report it.
+
 ## The plugin doesn't appear in the plugins tab
 Ensure the unpacked plugin folder is placed in the `addons` folder.
 
