@@ -3,7 +3,7 @@ DO NOT CHANGE THE TITLE!
 THIS PAGE IS LINKED IN THE PLUGIN!
 -->
 
-If you can't be in the same Wi-Fi network as the people you want to collaborate with, you can use network tunneling services or make your device visible to the whole internet.
+If you can't be in the same Wi-Fi network as the people you want to collaborate with, here's how you can still do that.
 
 # VPN tunneling (recommended)
 Tunneling allows you to **create a virtual LAN over the internet** that you and others can connect to.  
@@ -21,13 +21,16 @@ Here's a list of example services with free plans:
 *An account is always required to create a network, but it may not be required to just connect to one.
 
 # Port forwarding
->[!WARNING]
-> It's not recommended as it exposes your device to potential attacks from the internet.
+>[!CAUTION]
+> This is not recommended as it **exposes your device to attacks from the global internet**.
 >
 > Anyone will be able to connect to your exposed ports simply by using your IP address.
+>
+> Make sure to **always secure your session with a password or user approval**. 
 
-In order for devices from the internet to connect directly to your global IP address, you need to edit your router's firewall settings.
-For default, GodotTogether uses the `5017` port.
+By default, home routers block all inbound traffic.
 
-There are plenty of different routers out there, so making a manual here might not be the best idea.
+In order to allow it, you will need to configure **port forwarding** in your router's admin panel.  
+By default GodotTogether uses port `5017`.
+
 Please refer to your router's manual or online guides.
