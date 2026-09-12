@@ -4,11 +4,11 @@ If you can't be in the same Wi-Fi network as the people you want to collaborate 
 Tunneling allows you to create a virtual LAN network over the internet that you and others can connect to.
 Devices in the network will be able to interact with each other just like if they are connected to the same router.
 
-Most of those services should also allow you to whitelist and ban users.
+Most of those services should also allow you to whitelist and block users to ensure your network is secure.
 
-- [ZeroTier](https://www.zerotier.com/) (recommended)
-- [OpenVPN](https://openvpn.net/)
+- [ZeroTier](https://www.zerotier.com/)
 - [Tailscale](https://tailscale.com/)
+- [OpenVPN](https://openvpn.net/)
 
 # Opening ports
 >[!WARNING]
