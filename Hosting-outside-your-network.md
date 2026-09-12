@@ -6,7 +6,9 @@ THIS PAGE IS LINKED IN THE PLUGIN!
 If you can't be in the same Wi-Fi network as the people you want to collaborate with, here's how you can still do that.
 
 # VPN tunneling (recommended)
-Tunneling allows you to **create a virtual LAN over the internet** that you and others can connect to.  
+(Literally a virtual private network, **not** ProtonVPN or anything of this kind).
+
+VPNs made for tunneling allow you to **create a virtual LAN over the internet** that you and others can connect to.  
 All **connected devices**, are then able to **communicate with each other** based on their **assigned local IP addresses**.
 
 For example on ZeroTier, that IP address is called ZT or managed IP which you will see for every device in the network's admin panel.
