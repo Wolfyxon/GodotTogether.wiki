@@ -1,3 +1,8 @@
+<!-- 
+DO NOT CHANGE THE TITLE!
+THIS PAGE IS LINKED IN THE PLUGIN!
+-->
+
 If you can't be in the same Wi-Fi network as the people you want to collaborate with, you can use network tunneling services or make your device visible to the whole internet.
 
 # Tunneling / VPN (recommended)
