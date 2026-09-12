@@ -9,7 +9,7 @@ If you can't be in the same Wi-Fi network as the people you want to collaborate 
 Tunneling allows you to **create a virtual LAN over the internet** that you and others can connect to.  
 All **connected devices**, are then able to **communicate with each other** based on their **assigned local IP addresses**.
 
-For example on ZeroTier, that IP address is called the **managed IP** which you will see for every device in the network's admin panel.
+For example on ZeroTier, that IP address is called ZT or managed IP which you will see for every device in the network's admin panel.
 
 Here's a list of example services with free plans:
 | Service                               | Max free connections | Connection method   |
@@ -18,7 +18,7 @@ Here's a list of example services with free plans:
 | [Tailscale](https://tailscale.com/)   | infinite / 6 users   | Account             |
 | [OpenVPN](https://openvpn.net/)       | 2                    | File or network URL | 
 
-(An account is always required to create a network).
+An account is always required to create a network.
 
 # Port forwarding
 >[!WARNING]
