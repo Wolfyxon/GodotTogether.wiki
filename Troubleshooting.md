@@ -43,11 +43,19 @@ This is a known issue on Windows. Its cause is unknown.
 
 Simply try again.
 
-## My node changes don't appear for other users 
-This is a bug that keeps getting fixed and reappearing.
+## TileMap doesn't sync!
+Use `TileMapLayer` instead.
+
+The old `TileMap` is deprecated and implementing mode sync for it would create performance hell and would require a lot of effort. It's not worth it for something that's going to be removed.
+
+## My changes don't appear for other users
+(First read the section above)
+ 
+This is a bug.
 This is not your fault.
 
 You can try restarting the plugin or rejoining.
+If the issue persists, report a bug.
 
 ## Errors when enabling the plugin
 If you see errors in the console and the plugin doesn't work (or only works partially), try restarting Godot.
