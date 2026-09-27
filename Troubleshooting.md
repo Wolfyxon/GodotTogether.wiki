@@ -29,8 +29,14 @@ YourProject
 |_ project.godot
 ```
 Exact names are important!
- 
-## Godot freezes/crashes when reloading a scene
+
+## Godot crashes when enabling the plugin
+This is a very common issue on Windows.
+Currently there is no fix available.
+
+Simply try until it eventually works.
+
+## Godot freezes when reloading a scene
 This is a very annoying bug that the solution for is still unknown.
 
 It seems to most commonly happen when you reload a scene, while having nodes selected.  
@@ -63,4 +69,6 @@ If you see errors in the console and the plugin doesn't work (or only works part
 If the issue persists, [report it here](https://github.com/Wolfyxon/GodotTogether/issues) and include all the errors.
 
 ## I have a problem with something else
-[Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) to submit a question or a bug report.
+Feel free to [Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) to submit a question or a bug report.
+
+I'm happy to receive your reports! 
