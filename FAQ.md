@@ -22,6 +22,13 @@ See [installation guide in README](https://github.com/Wolfyxon/GodotTogether?tab
 ## How do I use it with someone outside of my network?
 See the [hosting outside your network](Hosting-outside-your-network) guide.
 
+## Does it work with other plugins?
+It should.
+
+The plugin is not dependent on user input, so if another plugin creates a node, or changes something, GodotTogether will still detect and sync that.
+
+However if other plugins manipulate the Godot's interface, similar to how GodotTogether does, you may encounter weird bugs.
+
 ## Does it support Godot 3?
 No.
 
