@@ -29,6 +29,11 @@ The plugin is not dependent on user input, so if another plugin creates a node, 
 
 However if other plugins manipulate the Godot's interface, similar to how GodotTogether does, you may encounter weird bugs.
 
+## Can I still use git alongside the plugin?
+Yes.
+
+GodotTogether has nothing to do with git, so you can freely use them together without any conflicts.
+
 ## Does it support Godot 3?
 No.
 
