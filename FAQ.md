@@ -34,6 +34,14 @@ Yes.
 
 GodotTogether has nothing to do with git, so you can freely use them together without any conflicts.
 
+## What's the possibility of my project getting corrupted?
+Low, even if Godot freezes or crashes. 
+Personally it has never happened to me and nobody ever reported it.
+
+However you should still obviously make frequent backups.
+
+If the plugin itself doesn't corrupt your project, people who you collaborate with may mess something up if they don't like you or want to troll you.
+
 ## Does it support Godot 3?
 No.
 
