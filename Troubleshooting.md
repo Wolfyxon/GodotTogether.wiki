@@ -49,7 +49,7 @@ This is a known issue on Windows. Its cause is unknown.
 
 Simply try again.
 
-## TileMap doesn't sync!
+## TileMap doesn't sync
 Use `TileMapLayer` instead.
 
 The old `TileMap` is deprecated and implementing mode sync for it would create performance hell and would require a lot of effort. It's not worth it for something that's going to be removed.
@@ -68,7 +68,15 @@ If you see errors in the console and the plugin doesn't work (or only works part
 
 If the issue persists, [report it here](https://github.com/Wolfyxon/GodotTogether/issues) and include all the errors.
 
-## I have a problem with something else
-Feel free to [Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) to submit a question or a bug report.
+## "Connection lost" right after connecting
+The host is running a newer (not yet officially released) source code version of the plugin.
 
-I'm happy to receive your reports! 
+New plugin versions reject old versions, but the old ones are unable to interpret the error message and just say "connection lost".
+
+Simply you need to update to the host's version or they have to downgrade to yours.
+
+## I have a problem with something else
+Feel free to [Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) to submit a question or a bug report.  
+If you want immediate support, [join the Discord server](https://discord.com/invite/RztUGCK).
+
+I'm happy to help you!
