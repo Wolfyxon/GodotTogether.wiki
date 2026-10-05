@@ -54,6 +54,10 @@ Use `TileMapLayer` instead.
 
 The old `TileMap` is deprecated and implementing mode sync for it would create performance hell and would require a lot of effort. It's not worth it for something that's going to be removed.
 
+## "RPC checksum failed" error in the console
+You and the host are using different versions of the plugin (likely a release and source code version).
+You both need to be using the exact same version.
+
 ## My changes don't appear for other users
 (First read the section above)
  
