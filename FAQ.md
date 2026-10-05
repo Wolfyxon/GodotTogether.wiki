@@ -23,11 +23,13 @@ See [installation guide in README](https://github.com/Wolfyxon/GodotTogether?tab
 See the [hosting outside your network](Hosting-outside-your-network) guide.
 
 ## Does it work with other plugins?
-It should.
+It should, but it depends what the other plugins are doing.
 
-The plugin is not dependent on user input, so if another plugin creates a node, or changes something, GodotTogether will still detect and sync that.
+GodotTogether will have issues if another plugin:
+- Uses the Godot's multiplayer API in the editor
+- Manipulates the Godot's interface in a similar way
 
-However if other plugins manipulate the Godot's interface, similar to how GodotTogether does, you may encounter weird bugs.
+But if you for example use some plugin that places nodes or modifies them in any way, GodotTogether will still detect these changes and sync them like if you would manually do them.
 
 ## Can I still use git alongside the plugin?
 Yes.
