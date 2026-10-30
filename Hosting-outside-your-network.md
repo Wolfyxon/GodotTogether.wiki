@@ -22,6 +22,10 @@ Here's a list of example services with **free** plans:
 
 *An account is always required to create a network, but it may not be required to just connect to one.
 
+>[!IMPORTANT]
+> Godot uses the **UDP protocol**, therefore a tunnel needs to support it.  
+> The services listed above support it, but **you should pay attention to that** when **searching for other** services.
+
 # Port forwarding
 >[!CAUTION]
 > This is not recommended as it **exposes your device to attacks from the global internet**.
