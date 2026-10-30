@@ -19,11 +19,11 @@ All **connected devices**, are then able to **communicate with each other** base
 5. Other users use it connect to your session
 
 ## Example services
-| Service                               | Max free connections | Connection method    | Account required* |
-|---------------------------------------|----------------------|----------------------|-------------------|
-| [ZeroTier](https://www.zerotier.com/) | 10                   | Network ID           |❌                 |
-| [Tailscale](https://tailscale.com/)   | infinite / 6 users   | Account invitation   |✅                 |
-| [OpenVPN](https://openvpn.net/)       | 2                    | File or network URL  |❌                 |
+| Service                               | Max free connections | Connection method    | Account required to join network* |
+|---------------------------------------|----------------------|----------------------|-----------------------------------|
+| [ZeroTier](https://www.zerotier.com/) | 10                   | Network ID           |❌                                 |
+| [Tailscale](https://tailscale.com/)   | infinite / 6 users   | Account invitation   |✅                                 |
+| [OpenVPN](https://openvpn.net/)       | 2                    | File or network URL  |❌                                 |
 
 *An account is always **required to create a network**, but it may not be required to just connect to one.
 
