@@ -9,18 +9,23 @@ If you can't be in the same Wi-Fi network as the people you want to collaborate 
 (Literally a virtual private network, **not** ProtonVPN or anything of this kind).
 
 VPNs made for tunneling allow you to **create a virtual LAN over the internet** that you and others can connect to.  
-All **connected devices**, are then able to **communicate with each other** based on their **assigned local IP addresses**.
+All **connected devices**, are then able to **communicate with each other** based on their **IP addresses provided by the network**.
 
-For example on ZeroTier, that IP address is called ZT or managed IP which you will see for every device in the network's admin panel.
+## The process
+1. You create a virtual network
+2. You and other people connect to the network via link, join code or invitation. This will require you to authorize every device or account.
+3. You start hosting your project with GodotTogether
+4. You check your IP address assigned by the network
+5. Other users use it connect to your session
 
-Here's a list of example services with **free** plans:
+## Example services
 | Service                               | Max free connections | Connection method    | Account required* |
 |---------------------------------------|----------------------|----------------------|-------------------|
 | [ZeroTier](https://www.zerotier.com/) | 10                   | Network ID           |❌                 |
 | [Tailscale](https://tailscale.com/)   | infinite / 6 users   | Account invitation   |✅                 |
 | [OpenVPN](https://openvpn.net/)       | 2                    | File or network URL  |❌                 |
 
-*An account is always required to create a network, but it may not be required to just connect to one.
+*An account is always **required to create a network**, but it may not be required to just connect to one.
 
 >[!IMPORTANT]
 > Godot uses the **UDP protocol**, therefore a tunnel needs to support it.  
