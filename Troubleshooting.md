@@ -36,10 +36,10 @@ Currently there is no fix available.
 
 Simply try until it eventually works.
 
-## Parse error when trying to enable the plugin
+## Parse error or other errors when enabling the plugin
 Try restarting Godot.
 
-If that doesn't help, report it. 
+If that doesn't help, [report it here](https://github.com/Wolfyxon/GodotTogether/issues).
 
 ## TileMap doesn't sync
 Use `TileMapLayer` instead.
@@ -58,11 +58,6 @@ This is not your fault.
 
 You can try restarting the plugin or rejoining.
 If the issue persists, report a bug.
-
-## Errors when enabling the plugin
-If you see errors in the console and the plugin doesn't work (or only works partially), try restarting Godot.
-
-If the issue persists, [report it here](https://github.com/Wolfyxon/GodotTogether/issues) and include all the errors.
 
 ## "Connection lost" right after connecting
 The host is running a newer (not yet officially released) source code version of the plugin.
