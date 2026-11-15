@@ -36,18 +36,10 @@ Currently there is no fix available.
 
 Simply try until it eventually works.
 
-## Godot freezes when reloading a scene
-This is a very annoying bug that the solution for is still unknown.
+## Parse error when trying to enable the plugin
+Try restarting Godot.
 
-It seems to most commonly happen when you reload a scene, while having nodes selected.  
-This is the Godot bug report: https://github.com/godotengine/godot/issues/114710
-
-Remember to unselect all nodes before reloading scenes, and hope for the best. 
-
-## Godot crashes when starting the plugin
-This is a known issue on Windows. Its cause is unknown.
-
-Simply try again.
+If that doesn't help, report it. 
 
 ## TileMap doesn't sync
 Use `TileMapLayer` instead.
