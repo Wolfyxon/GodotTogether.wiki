@@ -5,6 +5,9 @@ THIS PAGE IS LINKED IN THE PLUGIN!
 
 If you can't be in the same Wi-Fi network as the people you want to collaborate with, here's how you can still do that.
 
+# Connecting via Steam
+Coming in the next release!
+
 # VPN tunneling (recommended)
 (Literally a virtual private network, **not** ProtonVPN or anything of this kind).
 
