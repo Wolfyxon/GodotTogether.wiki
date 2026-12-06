@@ -1,21 +1,6 @@
 # Common issues and how to resolve them
 Also see the [frequently asked questions](FAQ).
 
-## I can't connect
-
-Here's a checklist:
-- Do you have internet or local connection? (Trust me, even the smartest people can forget this)
-- Is the host properly exposed? [How to host outside your local network](Hosting-outside-your-network)
-- Are both of you authorized in the network?
-- See if both of you can reach each other by running in your terminals/cmd: `ping ip.address.here`
-- Are you connecting to the same port as the server is running on?
-
-## I'm stuck on "Waiting for host's approval"
-This means the host hasn't manually approved your connection.
-Tell them to do that.
-
-Otherwise this is a bug. Please report it.
-
 ## The plugin doesn't appear in the plugins tab
 Ensure the unpacked plugin folder is placed in the `addons` folder.
 
@@ -30,21 +15,40 @@ YourProject
 ```
 Exact names are important!
 
+## "...hides a global script class" error
+You may have installed the plugin multiple times.
+
+A common mistake is installing the source code where you put 'GodotTogether-main' in your addons folder and then realize it's not supposed to be like that, so you download it again naming it 'GodotTogether', but not deleting the old 'GodotTogether-main'.
+
+Ensure there is only one version of GodotTogether installed and it's named `GodotTogether`, not ~~`GodotTogether-main` ~~`GodotTogether something`~~.
+
+## Errors in general when enabling the plugin
+**Ensure there is only one version of GodotTogether installed and it's named `GodotTogether`, not ~~`GodotTogether-main` ~~`GodotTogether something`~~**
+
+If you are sure everything is correct, try restarting Godot.
+
+If that doesn't help, [report it here](https://github.com/Wolfyxon/GodotTogether/issues) and make sure to include the full console output.
+
 ## Godot crashes when enabling the plugin
 This is a very common issue on Windows.
 Currently there is no fix available.
 
 Simply try until it eventually works.
 
-## "...hides a global script class" error
-You may have installed the plugin multiple times.
+## I can't connect
 
-A common mistake is installing the source code where you put 'GodotTogether-main' in your addons folder and then realize it's not supposed to be like that, so you download it again naming it 'GodotTogether', but not deleting the old 'GodotTogether-main'.
+Here's a checklist:
+- Do you have internet or local connection? (Trust me, even the smartest people can forget this)
+- Is the host properly exposed? [How to host outside your local network](Hosting-outside-your-network)
+- Are both of you authorized in the network?
+- See if both of you can reach each other by running in your terminals/cmd: `ping ip.address.here`
+- Are you connecting to the same port as the server is running on?
 
-## Errors in general when enabling the plugin
-Try restarting Godot.
+## I'm stuck on "Waiting for host's approval"
+This means the host hasn't manually approved your connection.
+Tell them to do that.
 
-If that doesn't help, [report it here](https://github.com/Wolfyxon/GodotTogether/issues) and make sure to include the full console output.
+Otherwise this is a bug. Please report it.
 
 ## TileMap doesn't sync
 Use `TileMapLayer` instead.
