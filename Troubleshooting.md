@@ -36,10 +36,15 @@ Currently there is no fix available.
 
 Simply try until it eventually works.
 
-## Parse error or other errors when enabling the plugin
+## "...hides a global script class" error
+You may have installed the plugin multiple times.
+
+A common mistake is installing the source code where you put 'GodotTogether-main' in your addons folder and then realize it's not supposed to be like that, so you download it again naming it 'GodotTogether', but not deleting the old 'GodotTogether-main'.
+
+## Errors in general when enabling the plugin
 Try restarting Godot.
 
-If that doesn't help, [report it here](https://github.com/Wolfyxon/GodotTogether/issues).
+If that doesn't help, [report it here](https://github.com/Wolfyxon/GodotTogether/issues) and make sure to include the full console output.
 
 ## TileMap doesn't sync
 Use `TileMapLayer` instead.
