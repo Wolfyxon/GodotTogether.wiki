@@ -20,10 +20,10 @@ You may have installed the plugin multiple times.
 
 A common mistake is installing the source code where you put 'GodotTogether-main' in your addons folder and then realize it's not supposed to be like that, so you download it again naming it 'GodotTogether', but not deleting the old 'GodotTogether-main'.
 
-Ensure there is only one version of GodotTogether installed and it's named `GodotTogether`, not ~~`GodotTogether-main` ~~`GodotTogether something`~~.
+Ensure there is only one version of GodotTogether installed and it's named `GodotTogether`, not ~~`GodotTogether-main`~~, ~~`GodotTogether SOMETHING`~~.
 
 ## Errors in general when enabling the plugin
-**Ensure there is only one version of GodotTogether installed and it's named `GodotTogether`, not ~~`GodotTogether-main` ~~`GodotTogether something`~~**
+**Ensure there is only one version of GodotTogether installed and it's named `GodotTogether`, not ~~`GodotTogether-main`~~, ~~`GodotTogether SOMETHING`~~**.
 
 If you are sure everything is correct, try restarting Godot.
 
