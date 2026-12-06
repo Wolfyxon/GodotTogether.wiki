@@ -77,6 +77,6 @@ Simply you need to update to the host's version or they have to downgrade to you
 
 ## I have a problem with something else
 Feel free to [Open an issue](https://github.com/Wolfyxon/GodotTogether/issues/new/choose) to submit a question or a bug report.  
-If you want immediate support, [join the Discord server](https://discord.com/invite/RztUGCK).
+If you want immediate support, [join the Discord server](https://discord.com/invite/RztUGCK), but be aware that I may not be online (especially outside 7:00 AM - 11:00 PM UTC).
 
 I'm happy to help you!
