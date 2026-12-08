@@ -1,22 +1,20 @@
 Here are some safety tips you should follow to make sure you use the plugin safely.
 
-# Only collaborate with trusted people
-With the use of `@tool` scripts others can add **malicious scripts** that **don't even require running the game** and could take over your system and steal sensitive data. In future a script scanning feature should be added to prevent that, but there's no guarantee it will work.
+## Only collaborate with trusted people
+Allowing **random people** to **mess with your project** puts you at risk of having your **project ruined**, **stolen** or **injected with malware**.
 
-If you're hosting, users who join will automatically have your entire project downloaded and they can steal it.
+You should **only join trusted people** and **only allow trusted people to join** you.
 
-When joining, be aware that **other users can also be malicious, not only the host**. 
+## Avoid public networks
+Currently the plugin doesn't offer encryption, so if someone intercepted your network traffic, they could use it to reconstruct and steal your project.
 
-# Don't use public networks
-You shouldn't use public Wi-Fi networks such as cafes or restaurants, as anyone there could be able to see your server.
+## Make backups
+There is a **risk** of your **project becoming corrupted** or **someone else messing it up** intentionally or not.
+You should also make backups when doing any kind of work, no matter if you're using this plugin, coding, drawing, editing or writing something.
+Software and hardware can fail, and it's often too late when it does.
 
-Also, currently the plugin's connection is not encrypted, so with enough determination, someone could observe your packets and reconstruct the edited project, stealing it.
+**Make backups** at least once **before starting a collaboration session** and store them outside your project's directory so nothing can touch them. The **best solution is** using version control like **Git**.
 
-You should only use private networks that only people you want to collaborate with connect to.
-
-If you can't use the same physical network, refer to [hosting outside your network](Hosting-outside-your-network).
-
-# Make backups
-The plugin has a low possibility of corrupting your project, or someone else accidentally or not could mess everything up.
-
-Make frequent backups. You can use version control tools (like git) for that, but make sure the game doesn't only live on your computer.
+## Always use the latest version of the plugin
+The plugin receives updates that fix various security issues and add proper protections.
+Always make sure to stay up to date.
