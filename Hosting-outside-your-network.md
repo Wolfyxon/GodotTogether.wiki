@@ -15,11 +15,12 @@ VPNs made for tunneling allow you to **create a virtual LAN over the internet** 
 All **connected devices**, are then able to **communicate with each other** based on their **IP addresses provided by the network**.
 
 ## The process
-1. You create a virtual network
-2. You and other people connect to the network via link, join code or invitation. This will require you to authorize every device or account.
-3. You start hosting your project with GodotTogether
-4. You check your IP address assigned by the network
-5. Other users use it connect to your session
+1. You create a virtual network on a given provider's admin panel website
+2. You and other people connect to the network via link, join code or invitation. 
+3. You to authorize every device or account that wants to join the network.
+4. You start hosting your project with GodotTogether
+5. You check your IP address assigned by the network
+6. You share it and then other users use it connect to your session
 
 ## Example services
 | Service                               | Max free connections | Connection method    | Account required to join network* |
