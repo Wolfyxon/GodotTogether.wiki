@@ -15,6 +15,11 @@ YourProject
 ```
 Exact names are important!
 
+## Nothing happens when I enable the plugin
+Check the console for errors.
+
+If the errors don't tell you what to do, continue reading this page and if it doesn't help, [report a bug](https://github.com/Wolfyxon/GodotTogether/issues/new/choose).
+
 ## "...hides a global script class" error
 You may have installed the plugin multiple times.
 
